@@ -53,7 +53,8 @@ A blueprint is a signed starter workspace in one offline file: the skills it
 installs, the permissions it asks for, the deployment modes it supports, and
 the workspace definitions (agents, routines, apps) the provisioner reads. The
 lifecycle is one module, `src/blueprint.ts`, exported from the package so
-Hanzo App and Command call it directly; the CLI is a thin wrapper.
+Hanzo App and Command can call it with no shell (that wiring is
+hanzo-inc/app#563 and hanzoai/desktop#66); the CLI is a thin wrapper.
 
   skill blueprint pack <blueprint.json> --root <dir> --out <bundle>
   skill blueprint sign <bundle> --key <ed25519.pem> --key-id <id>
